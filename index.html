@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#087f83">
+<meta name="description" content="فروشگاه صابون‌های دست‌ساز طبیعی کفشدوزک؛ انتخاب محصولات دست‌ساز و سفارش مستقیم در تلگرام.">
+<title>کفشدوزک | فروشگاه صابون دست‌ساز طبیعی</title>
+<style>
+:root{--teal:#087f83;--teal-dark:#07565b;--teal-deep:#073b40;--mint:#e5f5f1;--cream:#fffdf7;--gold:#c9a85e;--ink:#183b3b;--muted:#637b78;--line:#d8e9e4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5faf8;color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+a{color:inherit;text-decoration:none}.topbar{background:var(--teal-deep);color:#eaf8f5;text-align:center;padding:7px 14px;font-size:12px;letter-spacing:.2px}
+header{background:linear-gradient(130deg,#064c51,#087f83 58%,#25a9a2);color:white;position:relative;overflow:hidden}
+header:before,header:after{content:"";position:absolute;border:1px solid #ffffff26;border-radius:50%;width:330px;height:330px;pointer-events:none}
+header:before{top:-210px;right:-70px}header:after{bottom:-260px;left:-60px;width:430px;height:430px}
+.nav{max-width:1200px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative;z-index:1}
+.brand-mini{font-weight:bold;font-size:20px;letter-spacing:1px}.nav-links{display:flex;gap:22px;align-items:center;font-size:14px;color:#e4f5f2}
+.nav-links a:hover{color:#ffe3a3}.nav-cta{background:#fff;color:var(--teal-dark);padding:8px 16px;border-radius:999px;font-weight:bold}
+.hero{max-width:1200px;margin:auto;padding:28px 22px 62px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;position:relative;z-index:1}
+.hero-copy .eyebrow{display:inline-block;border:1px solid #d8c58b;color:#ffedbd;border-radius:99px;padding:4px 14px;font-size:12px;margin-bottom:12px}
+.hero h1{font-size:clamp(31px,5vw,54px);line-height:1.45;margin:0 0 10px;color:#fff;font-weight:800}
+.hero h1 span{color:#ffe1a0}.hero-copy p{max-width:590px;color:#e2f3ef;margin:0 0 22px;font-size:16px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.primary,.secondary{padding:11px 21px;border-radius:12px;font-weight:bold;display:inline-block}
+.primary{background:#f4d995;color:#284747;box-shadow:0 6px 18px #032d3040}.secondary{border:1px solid #c9e5df;color:white}
+.hero-logo{background:#ffffffed;border:1px solid #f1dba4;border-radius:28px;padding:15px;box-shadow:0 18px 45px #032d3040;max-width:460px;justify-self:center}
+.hero-logo img{width:100%;height:auto;display:block;object-fit:contain}
+.trust-strip{max-width:1100px;margin:-25px auto 0;position:relative;z-index:2;padding:0 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.trust-item{background:white;border:1px solid var(--line);border-radius:14px;padding:13px;text-align:center;box-shadow:0 8px 24px #123b3810;font-size:13px;color:var(--teal-dark)}
+.trust-item b{display:block;font-size:15px;color:var(--ink)}
+.section-head{text-align:center;max-width:780px;margin:58px auto 24px;padding:0 18px}
+.section-head .kicker{color:var(--teal);font-size:12px;font-weight:bold;letter-spacing:1px}
+.section-head h2{font-size:30px;margin:4px 0;color:var(--teal-deep)}.section-head p{color:var(--muted);margin:0}
+.products{max-width:1200px;margin:0 auto 70px;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:20px}
+.product-card{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 9px 25px #0d55500c;transition:transform .2s,box-shadow .2s}
+.product-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px #0d55501a}
+.photo-link{display:block;position:relative;background:#eaf5f1;overflow:hidden}
+.photo-link img{width:100%;aspect-ratio:1/1;display:block;object-fit:cover;transition:transform .3s}
+.product-card:hover .photo-link img{transform:scale(1.035)}
+.photo-hint{position:absolute;bottom:10px;left:10px;background:#063f43cc;color:white;padding:3px 10px;border-radius:99px;font-size:11px;opacity:0;transition:opacity .2s}
+.product-card:hover .photo-hint{opacity:1}
+.product-info{padding:17px;display:flex;flex-direction:column;flex:1}
+.product-info h3{font-size:17px;margin:0 0 7px;color:var(--teal-deep)}
+.product-info p{font-size:13px;color:var(--muted);margin:0 0 12px;min-height:52px}
+.price{font-size:22px;font-weight:bold;color:var(--teal);margin-top:auto;margin-bottom:12px}.price small{font-size:12px;color:var(--muted);font-weight:normal}
+.premium{display:inline-block;align-self:flex-start;background:#fff5db;border:1px solid #e8d29a;color:#876a2b;padding:2px 9px;border-radius:99px;font-size:11px;margin-bottom:7px}
+.order-btn{display:flex;justify-content:center;align-items:center;gap:8px;background:var(--teal);color:white;padding:10px 12px;border-radius:10px;font-size:13px;font-weight:bold}
+.order-btn:hover{background:var(--teal-dark)}.order-btn span{font-size:18px}
+.about{background:linear-gradient(120deg,#e8f5f1,#f7fcfa);border-block:1px solid var(--line);padding:38px 20px;text-align:center}
+.about-inner{max-width:850px;margin:auto}.about h2{margin:0 0 8px;color:var(--teal-deep)}.about p{color:var(--muted);margin:0}
+footer{background:var(--teal-deep);color:#e8f5f2;text-align:center;padding:35px 18px 22px}
+.footer-brand{font-size:23px;font-weight:bold}.footer-en{letter-spacing:3px;color:#c3dfd8;font-size:12px}
+.socials{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:18px 0}
+.socials a{border:1px solid #7eb9af;border-radius:99px;padding:7px 18px}.socials a:hover{background:#ffffff18}
+.copy{font-size:11px;color:#b9d4ce;margin-top:18px}
+@media(max-width:760px){.nav{padding:12px 16px}.nav-links a:not(.nav-cta){display:none}.hero{grid-template-columns:1fr;text-align:center;padding-top:22px}.hero-copy p{margin-inline:auto}.hero-actions{justify-content:center}.hero-logo{grid-row:1;max-width:300px}.trust-strip{grid-template-columns:1fr;margin-top:-18px}.section-head{margin-top:42px}.section-head h2{font-size:25px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 12px}.product-info{padding:12px}.product-info h3{font-size:14px}.product-info p{font-size:12px;min-height:68px}.price{font-size:18px}.order-btn{font-size:12px;padding:9px 6px}}
+@media(max-width:420px){.products{grid-template-columns:1fr}.product-info p{min-height:0}}
+
+/* Luxury turquoise + gold refinements */
+.hero-logo{background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;box-shadow:none!important;max-width:460px;justify-self:center}
+.hero-logo img{filter:drop-shadow(0 12px 18px #032d3040)}
+.product-card{border:1.5px solid #c9a85e!important;border-radius:25px!important;box-shadow:0 8px 22px #0d555012,inset 0 0 0 4px #d5b96b20!important}
+.product-card:hover{box-shadow:0 16px 32px #0d55501a,0 0 0 2px #d8bb70!important}
+.photo-link{border-bottom:1px solid #d7b96d}
+.trust-item{border:1px solid #d6b96e!important;border-radius:20px!important;box-shadow:0 8px 24px #123b3810,inset 0 0 0 3px #d6b96e18!important}
+.section-head .kicker{display:inline-block;padding:3px 17px;border:1px solid #c9a85e;border-radius:99px}
+.section-head h2{position:relative;display:inline-block;padding:0 28px}
+.section-head h2:before,.section-head h2:after{content:"";position:absolute;top:50%;width:22px;height:1px;background:#c9a85e}
+.section-head h2:before{right:0}.section-head h2:after{left:0}
+.topbar{border-bottom:2px solid #c9a85e}
+footer{border-top:2px solid #c9a85e}
+.primary{border:1px solid #e9cf8c;border-radius:999px}
+
+
+/* KAFSHDOOZAK 3D GOLD EDITION — responsive polish */
+:root{--gold-light:#fff0b7;--gold-mid:#d8b65f;--gold-deep:#8b6826}
+body{background:radial-gradient(ellipse at 50% 0%,#fff 0%,#f4faf8 58%,#eaf5f1 100%)}
+.topbar{box-shadow:0 3px 12px #062f3020;letter-spacing:.25px}
+header{background:radial-gradient(ellipse at 18% 20%,#ffffff18 0 1px,transparent 2px),linear-gradient(125deg,#063f43 0%,#087f83 52%,#22a69d 100%);box-shadow:0 12px 35px #063d3d24}
+.brand-mini{color:#fff3c7;text-shadow:1px 1px 0 #9a762e,2px 2px 0 #76551d,3px 4px 7px #001f20a8}
+.hero h1{color:#fff8df;text-shadow:1px 1px 0 #b18b3c,2px 2px 0 #80601f,3px 4px 0 #594216,0 8px 16px #001f20a0}
+.hero h1 span{color:#ffe7a5;text-shadow:1px 1px 0 #b28a37,2px 2px 0 #805e1b,3px 4px 0 #624716,0 8px 18px #001f20a0}
+.hero-copy .eyebrow{box-shadow:inset 0 1px 0 #fff8d8,0 4px 12px #001f2038;background:linear-gradient(145deg,#fff4ce18,#b38a3718)}
+.hero-logo img{filter:drop-shadow(0 12px 0 #73551d55) drop-shadow(0 18px 18px #001e2070)}
+.primary{background:linear-gradient(145deg,#fff0bd 0%,#e5c574 52%,#bd9647 100%);border:1px solid #fff0bd;box-shadow:0 4px 0 #8b682d,0 9px 20px #001e2050,inset 0 1px 0 #fff9df;transition:transform .18s,box-shadow .18s}
+.primary:hover{transform:translateY(-2px);box-shadow:0 6px 0 #8b682d,0 13px 24px #001e2055}
+.secondary{box-shadow:0 5px 16px #001e2030,inset 0 1px 0 #ffffff30}
+.trust-item{box-shadow:0 7px 0 #c6a45b40,0 12px 24px #0d555018,inset 0 1px 0 #fff!important}
+.trust-item b{text-shadow:0 1px 0 #e8d6a5}
+.section-head h2{color:#07565b;text-shadow:1px 1px 0 #d9bd78,2px 3px 0 #b08b43,3px 5px 8px #174c4b35}
+.product-card{position:relative;transform-style:preserve-3d;box-shadow:0 5px 0 #b18b43,0 12px 24px #0b48451c,inset 0 0 0 4px #fff8e5!important;transition:transform .22s ease,box-shadow .22s ease}
+.product-card:hover{transform:translateY(-6px) rotateX(1deg);box-shadow:0 8px 0 #a77f36,0 22px 35px #0b48452b,0 0 0 2px #e6cd8d!important}
+.product-info h3{text-shadow:0 1px 0 #e5d5aa}
+.price{color:#087f83;text-shadow:1px 1px 0 #e6d4a0,0 3px 8px #0b555022}
+.order-btn{background:linear-gradient(145deg,#159b98,#05666b);box-shadow:0 4px 0 #06464a,0 7px 14px #073f4030,inset 0 1px 0 #ffffff40;transition:transform .18s,box-shadow .18s}
+.order-btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 #06464a,0 11px 18px #073f4038,inset 0 1px 0 #ffffff40}
+.premium{background:linear-gradient(145deg,#fff6d9,#e8d19a);box-shadow:0 3px 8px #8b682622,inset 0 1px 0 #fff}
+.about{box-shadow:inset 0 8px 22px #0d55500b}
+.about h2,footer .footer-brand{text-shadow:1px 1px 0 #d7b96d,2px 3px 0 #8c692b,0 6px 12px #001e2038}
+.socials a{box-shadow:0 3px 0 #032e32,0 7px 14px #001e2030}
+@media(max-width:760px){
+.nav{padding:12px 14px}.brand-mini{font-size:17px}.hero{gap:18px;padding:20px 16px 52px}.hero-logo{max-width:min(68vw,270px)}
+.hero h1{font-size:clamp(29px,8vw,40px);line-height:1.5}.hero-copy p{font-size:14px;line-height:2}
+.trust-strip{gap:9px;padding-inline:12px}.trust-item{padding:10px 8px;font-size:12px}.trust-item b{font-size:14px}
+.section-head{margin:38px auto 20px}.section-head h2{font-size:clamp(22px,6vw,27px);padding-inline:20px}
+.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-inline:12px}
+.product-card{border-radius:18px!important;box-shadow:0 4px 0 #b18b43,0 8px 18px #0b48451c,inset 0 0 0 3px #fff8e5!important}
+.photo-link img{aspect-ratio:1/1;object-fit:cover}.product-info{padding:10px}
+.product-info h3{font-size:clamp(12px,3.5vw,14px);line-height:1.8}.product-info p{font-size:11px;line-height:1.8;min-height:70px;margin-bottom:8px}
+.price{font-size:17px;margin-bottom:9px}.price small{font-size:10px}.order-btn{font-size:11px;padding:9px 5px;border-radius:9px}
+.premium{font-size:10px;padding:2px 6px}footer{padding:28px 14px 20px}
+}
+@media(max-width:380px){
+.products{gap:9px;padding-inline:9px}.product-info{padding:8px}.product-info p{font-size:10px;min-height:76px}
+.product-info h3{font-size:12px}.price{font-size:15px}.order-btn{font-size:10px}
+.hero-actions a{padding:10px 14px;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
+.product-card:hover,.primary:hover,.order-btn:hover{transform:none}
+}
+
+/* KAFSHDOOZAK 3D GOLD EDITION */
+
+/* Official marketplace shortcuts */
+.marketplaces{max-width:1050px;margin:0 auto 64px;padding:0 20px}
+.marketplaces-inner{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.marketplace-link,.marketplace-soon{display:flex;align-items:center;justify-content:center;gap:12px;min-height:88px;padding:14px;background:#fff;border:1.5px solid #d6b96e;border-radius:20px;box-shadow:0 5px 0 #b18b4340,0 10px 22px #0b484512;color:var(--teal-deep);font-weight:bold}
+.marketplace-link:hover{transform:translateY(-3px);box-shadow:0 8px 0 #a77f36,0 15px 26px #0b48451c}
+.marketplace-icon{width:44px;height:44px;object-fit:contain;border-radius:12px;background:#fff;flex:0 0 44px}
+.marketplace-name{display:block;font-size:16px}.marketplace-status{display:block;font-size:11px;color:var(--muted);font-weight:normal}
+.marketplace-soon{opacity:.78}
+@media(max-width:650px){.marketplaces{padding:0 12px}.marketplaces-inner{gap:9px}.marketplace-link,.marketplace-soon{min-height:82px;padding:9px 5px;gap:6px;flex-direction:column;text-align:center;border-radius:15px}.marketplace-icon{width:36px;height:36px;flex-basis:36px}.marketplace-name{font-size:13px}.marketplace-status{font-size:10px}}
+
+
+/* Product purchase codes + interactive cart hint */
+.product-code{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin:0 0 9px;padding:3px 10px;border:1px dashed #c9a85e;border-radius:999px;background:linear-gradient(135deg,#fffaf0,#fff);color:#806128;font-size:11px}
+.product-code b{direction:ltr;letter-spacing:.7px;color:#07565b;font-size:12px}
+.order-btn{position:relative;overflow:visible;isolation:isolate}
+.order-btn .cart-icon{font-size:21px;line-height:1;filter:drop-shadow(0 2px 1px #002e3050);transition:transform .2s}
+.order-btn:hover .cart-icon,.order-btn:focus-visible .cart-icon{transform:translateY(-2px) scale(1.12)}
+.order-btn .cart-tooltip{position:absolute;z-index:20;right:50%;bottom:calc(100% + 12px);transform:translate(50%,6px);width:min(280px,85vw);padding:10px 13px;border:1px solid #d8bd78;border-radius:12px;background:#fffdf5;color:#254747;font-size:11px;font-weight:normal;line-height:1.8;text-align:center;box-shadow:0 8px 24px #062f3040;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,transform .18s,visibility .18s}
+.order-btn .cart-tooltip:after{content:"";position:absolute;top:100%;right:calc(50% - 7px);border:7px solid transparent;border-top-color:#fffdf5}
+.order-btn:hover .cart-tooltip,.order-btn:focus-visible .cart-tooltip{opacity:1;visibility:visible;transform:translate(50%,0)}
+@media(max-width:760px){.order-btn .cart-tooltip{width:min(250px,78vw)}}
+
+
+.nav-cta{display:inline-flex;align-items:center;justify-content:center;gap:9px}
+.nav-cta-icon{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;border-radius:50%;background:rgba(255,255,255,.2);font-size:15px;line-height:1;transform:rotate(-8deg)}
+.nav-cta:hover .nav-cta-icon{transform:rotate(0) scale(1.08);transition:transform .2s ease}
+
+
+.nav-cta.nav-cart-only{position:relative;display:inline-flex;align-items:center;justify-content:center;width:48px;height:44px;min-width:48px;padding:0;border-radius:14px;overflow:visible}
+.nav-cart-symbol{font-size:25px;line-height:1;filter:drop-shadow(0 2px 1px #002e3040);transition:transform .2s ease}
+.nav-cart-tooltip{position:absolute;z-index:50;right:50%;top:calc(100% + 10px);transform:translate(50%,-4px);white-space:nowrap;padding:8px 13px;border:1px solid #d8bd78;border-radius:10px;background:#fffdf5;color:#254747;font-size:12px;font-weight:700;box-shadow:0 7px 20px #062f3040;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,transform .18s,visibility .18s}
+.nav-cta.nav-cart-only:hover .nav-cart-symbol,.nav-cta.nav-cart-only:focus-visible .nav-cart-symbol{transform:scale(1.12)}
+.nav-cta.nav-cart-only:hover .nav-cart-tooltip,.nav-cta.nav-cart-only:focus-visible .nav-cart-tooltip{opacity:1;visibility:visible;transform:translate(50%,0)}
+
+</style>
+</head>
+<body>
+<div class="topbar">ساخته‌شده با عشق و دقت · صابون دست‌ساز طبیعی کفشدوزک</div>
+<header>
+  <nav class="nav">
+    <div class="brand-mini">KAFSHDOOZAK</div>
+    <div class="nav-links"><a href="#products">محصولات</a><a href="#about">درباره ما</a><a href="#contact">ارتباط با ما</a><a class="nav-cta nav-cart-only" href="https://t.me/open135588" target="_blank" rel="noopener" aria-label="سفارش خرید"><span class="nav-cart-symbol" aria-hidden="true">🛒</span><span class="nav-cart-tooltip">سفارش خرید</span></a></div>
+  </nav>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">HANDMADE NATURAL SOAP</span>
+      <h1>زیبایی طبیعی،<br><span>در لمس لطافت</span></h1>
+      <p>به دنیای صابون‌های دست‌ساز کفشدوزک خوش آمدید؛ محصولاتی که با دقت و عشق آماده می‌شوند تا لحظه شست‌وشوی روزانه را دلپذیرتر کنند.</p>
+      <div class="hero-actions"><a class="primary" href="#products">مشاهده محصولات</a><a class="secondary" href="https://instagram.com/kafshdoozak.soapshop" target="_blank" rel="noopener">اینستاگرام کفشدوزک</a></div>
+    </div>
+    <div class="hero-logo"><img src="kafshdoozak-logo.png" alt="لوگوی اصلی کفشدوزک"></div>
+  </section>
+</header>
+<section class="trust-strip">
+  <div class="trust-item"><b>ساخت دست‌ساز</b>با عشق و دقت</div>
+  <div class="trust-item"><b>انتخاب متنوع</b>ترکیبات گوناگون و دلپذیر</div>
+  <div class="trust-item"><b>سفارش آسان</b>ارتباط مستقیم در تلگرام</div>
+</section>
+<section class="section-head" id="products"><div class="kicker">KAFSHDOOZAK COLLECTION</div><h2>محصولات کفشدوزک</h2><p>صابون مورد علاقه‌ات را انتخاب کن و برای ثبت سفارش مستقیم پیام بده.</p></section>
+<main class="products">
+
+      <article class="product-card">
+        <a class="photo-link" href="milk-coconut.jpg" target="_blank" rel="noopener">
+          <img src="milk-coconut.jpg" alt="صابون شیر و روغن نارگیل" loading="lazy">
+          <span class="photo-hint">مشاهده تصویر</span>
+        </a>
+        <div class="product-info">
+          
+          <h3>صابون شیر و روغن نارگیل</h3>
+          <p>ترکیبی لطیف از شیر و روغن نارگیل برای شست‌وشویی دلپذیر و مراقبت روزانه پوست.</p>
+          <div class="product-code">کد خرید: <b>KF-001</b></div>
+          <div class="price">345,000 <small>تومان</small></div>
+          <a class="order-btn" href="https://t.me/open135588?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B5%D8%A7%D8%A8%D9%88%D9%86%20%D8%B4%DB%8C%D8%B1%20%D9%88%20%D8%B1%D9%88%D8%BA%D9%86%20%D9%86%D8%A7%D8%B1%DA%AF%DB%8C%D9%84%20%DA%A9%D9%81%D8%B4%D8%AF%D9%88%D8%B2%DA%A9%20%D8%B1%D8%A7%20%D8%B3%D9%81%D8%A7%D8%B1%D8%B4%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85.%20%DA%A9%D8%AF%20%D8%AE%D8%B1%DB%8C%D8%AF%3A%20KF-001" target="_blank" rel="noopener"><span class="cart-icon" aria-hidden="true">🛒</span><span class="cart-label">سفارش با کد محصول</span><span class="cart-tooltip">برای ثبت سفارش، روی سبد خرید بزنید؛ کد محصول به پیام تلگرام اضافه شده است.</span></a>
+        </div>
+      </article>
+      <article class="product-card">
+        <a class="photo-link" href="coffee-aloe.jpg" target="_blank" rel="noopener">
+          <img src="coffee-aloe.jpg" alt="صابون قهوه و آلوئه‌ورا" loading="lazy">
+          <span class="photo-hint">مشاهده تصویر</span>
+        </a>
+        <div class="product-info">
+          
+          <h3>صابون قهوه و آلوئه‌ورا</h3>
+          <p>ترکیبی از عطر دلنشین قهوه و طراوت آلوئه‌ورا برای تجربه‌ای متفاوت از شست‌وشوی پوست.</p>
+          <div class="product-code">کد خرید: <b>KF-002</b></div>
+          <div class="price">350,000 <small>تومان</small></div>
+          <a class="order-btn" href="https://t.me/open135588?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B5%D8%A7%D8%A8%D9%88%D9%86%20%D9%82%D9%87%D9%88%D9%87%20%D9%88%20%D8%A2%D9%84%D9%88%D8%A6%D9%87%E2%80%8C%D9%88%D8%B1%D8%A7%20%DA%A9%D9%81%D8%B4%D8%AF%D9%88%D8%B2%DA%A9%20%D8%B1%D8%A7%20%D8%B3%D9%81%D8%A7%D8%B1%D8%B4%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85.%20%DA%A9%D8%AF%20%D8%AE%D8%B1%DB%8C%D8%AF%3A%20KF-002" target="_blank" rel="noopener"><span class="cart-icon" aria-hidden="true">🛒</span><span class="cart-label">سفارش با کد محصول</span><span class="cart-tooltip">برای ثبت سفارش، روی سبد خرید بزنید؛ کد محصول به پیام تلگرام اضافه شده است.</span></a>
+        </div>
+      </article>
+      <article class="product-card">
+        <a class="photo-link" href="turmeric.jpg" target="_blank" rel="noopener">
+          <img src="turmeric.jpg" alt="صابون زردچوبه لایه‌بردار" loading="lazy">
+          <span class="photo-hint">مشاهده تصویر</span>
+        </a>
+        <div class="product-info">
+          
+          <h3>صابون زردچوبه لایه‌بردار</h3>
+          <p>حاوی زردچوبه؛ مناسب شست‌وشو و کمک به پاک‌سازی ملایم پوست.</p>
+          <div class="product-code">کد خرید: <b>KF-003</b></div>
+          <div class="price">355,000 <small>تومان</small></div>
+          <a class="order-btn" href="https://t.me/open135588?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B5%D8%A7%D8%A8%D9%88%D9%86%20%D8%B2%D8%B1%D8%AF%DA%86%D9%88%D8%A8%D9%87%20%D9%84%D8%A7%DB%8C%D9%87%E2%80%8C%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%20%DA%A9%D9%81%D8%B4%D8%AF%D9%88%D8%B2%DA%A9%20%D8%B1%D8%A7%20%D8%B3%D9%81%D8%A7%D8%B1%D8%B4%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85.%20%DA%A9%D8%AF%20%D8%AE%D8%B1%DB%8C%D8%AF%3A%20KF-003" target="_blank" rel="noopener"><span class="cart-icon" aria-hidden="true">🛒</span><span class="cart-label">سفارش با کد محصول</span><span class="cart-tooltip">برای ثبت سفارش، روی سبد خرید بزنید؛ کد محصول به پیام تلگرام اضافه شده است.</span></a>
+        </div>
+      </article>
+      <article class="product-card">
+        <a class="photo-link" href="aloe-coconut.jpg" target="_blank" rel="noopener">
+          <img src="aloe-coconut.jpg" alt="صابون آلوئه‌ورا و روغن نارگیل" loading="lazy">
+          <span class="photo-hint">مشاهده تصویر</span>
+        </a>
+        <div class="product-info">
+          
+          <h3>صابون آلوئه‌ورا و روغن نارگیل</h3>
+          <p>ترکیبی از طراوت آلوئه‌ورا و لطافت روغن نارگیل برای مراقبت روزانه پوست.</p>
+          <div class="product-code">کد خرید: <b>KF-004</b></div>
+          <div class="price">360,000 <small>تومان</small></div>
+          <a class="order-btn" href="https://t.me/open135588?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B5%D8%A7%D8%A8%D9%88%D9%86%20%D8%A2%D9%84%D9%88%D8%A6%D9%87%E2%80%8C%D9%88%D8%B1%D8%A7%20%D9%88%20%D8%B1%D9%88%D8%BA%D9%86%20%D9%86%D8%A7%D8%B1%DA%AF%DB%8C%D9%84%20%DA%A9%D9%81%D8%B4%D8%AF%D9%88%D8%B2%DA%A9%20%D8%B1%D8%A7%20%D8%B3%D9%81%D8%A7%D8%B1%D8%B4%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85.%20%DA%A9%D8%AF%20%D8%AE%D8%B1%DB%8C%D8%AF%3A%20KF-004" target="_blank" rel="noopener"><span class="cart-icon" aria-hidden="true">🛒</span><span class="cart-label">سفارش با کد محصول</span><span class="cart-tooltip">برای ثبت سفارش، روی سبد خرید بزنید؛ کد محصول به پیام تلگرام اضافه شده است.</span></a>
+        </div>
+      </article>
+      <article class="product-card">
+        <a class="photo-link" href="aloe-turmeric.jpg" target="_blank" rel="noopener">
+          <img src="aloe-turmeric.jpg" alt="صابون آلوئه‌ورا و زردچوبه" loading="lazy">
+          <span class="photo-hint">مشاهده تصویر</span>
+        </a>
+        <div class="product-info">
+          
+          <h3>صابون آلوئه‌ورا و زردچوبه</h3>
+          <p>ترکیبی گیاهی برای پاک‌سازی ملایم و کمک به حفظ لطافت پوست.</p>
+          <div class="product-code">کد خرید: <b>KF-005</b></div>
+          <div class="price">365,000 <small>تومان</small></div>
+          <a class="order-btn" href="https://t.me/open135588?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B5%D8%A7%D8%A8%D9%88%D9%86%20%D8%A2%D9%84%D9%88%D8%A6%D9%87%E2%80%8C%D9%88%D8%B1%D8%A7%20%D9%88%20%D8%B2%D8%B1%D8%AF%DA%86%D9%88%D8%A8%D9%87%20%DA%A9%D9%81%D8%B4%D8%AF%D9%88%D8%B2%DA%A9%20%D8%B1%D8%A7%20%D8%B3%D9%81%D8%A7%D8%B1%D8%B4%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85.%20%DA%A9%D8%AF%20%D8%AE%D8%B1%DB%8C%D8%AF%3A%20KF-005" target="_blank" rel="noopener"><span class="cart-icon" aria-hidden="true">🛒</span><span class="cart-label">سفارش با کد محصول</span><span class="cart-tooltip">برای ثبت سفارش، روی سبد خرید بزنید؛ کد محصول به پیام تلگرام اضافه شده است.</span></a>
+        </div>
+      </article>
+      <article class="product-card">
+        <a class="photo-link" href="milk-turmeric.jpg" target="_blank" rel="noopener">
+          <img src="milk-turmeric.jpg" alt="صابون شیر و زردچوبه" loading="lazy">
+          <span class="photo-hint">مشاهده تصویر</span>
+        </a>
+        <div class="product-info">
+          
+          <h3>صابون شیر و زردچوبه</h3>
+          <p>ترکیبی از لطافت شیر و زردچوبه برای تجربه‌ای دلپذیر از پاک‌سازی روزانه پوست.</p>
+          <div class="product-code">کد خرید: <b>KF-006</b></div>
+          <div class="price">370,000 <small>تومان</small></div>
+          <a class="order-btn" href="https://t.me/open135588?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B5%D8%A7%D8%A8%D9%88%D9%86%20%D8%B4%DB%8C%D8%B1%20%D9%88%20%D8%B2%D8%B1%D8%AF%DA%86%D9%88%D8%A8%D9%87%20%DA%A9%D9%81%D8%B4%D8%AF%D9%88%D8%B2%DA%A9%20%D8%B1%D8%A7%20%D8%B3%D9%81%D8%A7%D8%B1%D8%B4%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85.%20%DA%A9%D8%AF%20%D8%AE%D8%B1%DB%8C%D8%AF%3A%20KF-006" target="_blank" rel="noopener"><span class="cart-icon" aria-hidden="true">🛒</span><span class="cart-label">سفارش با کد محصول</span><span class="cart-tooltip">برای ثبت سفارش، روی سبد خرید بزنید؛ کد محصول به پیام تلگرام اضافه شده است.</span></a>
+        </div>
+      </article>
+      <article class="product-card">
+        <a class="photo-link" href="silk-coconut.jpg" target="_blank" rel="noopener">
+          <img src="silk-coconut.jpg" alt="صابون ابریشم و روغن نارگیل" loading="lazy">
+          <span class="photo-hint">مشاهده تصویر</span>
+        </a>
+        <div class="product-info">
+          <span class="premium">ویژه‌ترین محصول مجموعه</span>
+          <h3>صابون ابریشم و روغن نارگیل</h3>
+          <p>ترکیبی لطیف از ابریشم و روغن نارگیل برای شست‌وشو و مراقبت روزانه پوست.</p>
+          <div class="product-code">کد خرید: <b>KF-007</b></div>
+          <div class="price">390,000 <small>تومان</small></div>
+          <a class="order-btn" href="https://t.me/open135588?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B5%D8%A7%D8%A8%D9%88%D9%86%20%D8%A7%D8%A8%D8%B1%DB%8C%D8%B4%D9%85%20%D9%88%20%D8%B1%D9%88%D8%BA%D9%86%20%D9%86%D8%A7%D8%B1%DA%AF%DB%8C%D9%84%20%DA%A9%D9%81%D8%B4%D8%AF%D9%88%D8%B2%DA%A9%20%D8%B1%D8%A7%20%D8%B3%D9%81%D8%A7%D8%B1%D8%B4%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85.%20%DA%A9%D8%AF%20%D8%AE%D8%B1%DB%8C%D8%AF%3A%20KF-007" target="_blank" rel="noopener"><span class="cart-icon" aria-hidden="true">🛒</span><span class="cart-label">سفارش با کد محصول</span><span class="cart-tooltip">برای ثبت سفارش، روی سبد خرید بزنید؛ کد محصول به پیام تلگرام اضافه شده است.</span></a>
+        </div>
+      </article>
+</main>
+
+<section class="section-head" id="stores">
+  <div class="kicker">OFFICIAL SALES CHANNELS</div>
+  <h2>فروشگاه‌های کفشدوزک</h2>
+  <p>برای خرید از فروشگاه مورد نظرتان، آیکن آن را انتخاب کنید.</p>
+</section>
+<section class="marketplaces" aria-label="فروشگاه‌های رسمی کفشدوزک">
+  <div class="marketplaces-inner">
+    <a class="marketplace-link" href="https://basalam.com/open_kafshdozak" target="_blank" rel="noopener" aria-label="ورود به غرفه کفشدوزک در باسلام">
+      <img class="marketplace-icon" src="https://www.google.com/s2/favicons?domain=basalam.com&sz=128" alt="آیکن باسلام">
+      <span><span class="marketplace-name">باسلام</span><span class="marketplace-status">ورود به غرفه کفشدوزک</span></span>
+    </a>
+    <div class="marketplace-soon" aria-label="خانومی؛ لینک به‌زودی اضافه می‌شود">
+      <img class="marketplace-icon" src="https://www.google.com/s2/favicons?domain=khanoumi.com&sz=128" alt="آیکن خانومی">
+      <span><span class="marketplace-name">خانومی</span><span class="marketplace-status">به‌زودی</span></span>
+    </div>
+    <div class="marketplace-soon" aria-label="ترب؛ لینک به‌زودی اضافه می‌شود">
+      <img class="marketplace-icon" src="https://www.google.com/s2/favicons?domain=torob.com&sz=128" alt="آیکن ترب">
+      <span><span class="marketplace-name">ترب</span><span class="marketplace-status">به‌زودی</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about"><div class="about-inner"><h2>طبیعت، لطافت و عشق در دستان شما</h2><p>در کفشدوزک، هر صابون با توجه به جزئیات و با دقت آماده می‌شود. برای اطلاع از موجودی، روش ارسال و ثبت سفارش با ما در ارتباط باشید.</p></div></section>
+<footer id="contact">
+  <div class="footer-brand">کفشدوزک | KAFSHDOOZAK</div>
+  <div class="footer-en">HANDMADE NATURAL SOAP</div>
+  <div>طبیعت، لطافت و عشق در دستان شما</div>
+  <div class="socials"><a href="https://t.me/open135588" target="_blank" rel="noopener">پیام به ادمین فروش</a><a href="https://instagram.com/kafshdoozak.soapshop" target="_blank" rel="noopener">اینستاگرام کفشدوزک</a></div>
+  <div class="copy">© KAFSHDOOZAK · تمامی حقوق محفوظ است</div>
+</footer>
+</body></html>
